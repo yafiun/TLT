@@ -3,6 +3,10 @@ plugins {
     id("org.jetbrains.kotlin.plugin.compose")
 }
 
+base {
+    archivesName.set("TLT")
+}
+
 android {
     namespace = "com.tlt.translator"
     buildToolsVersion = "37.0.0"
