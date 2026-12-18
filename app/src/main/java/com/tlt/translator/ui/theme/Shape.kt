@@ -1,0 +1,6 @@
+package com.tlt.translator.ui.theme
+
+import androidx.compose.material3.Shapes
+
+/** Material 3 Expressive default shape scale, matching StitchX. */
+val ExpressiveShapes: Shapes = Shapes()
