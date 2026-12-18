@@ -3,7 +3,7 @@
 TLT is now a self-contained **in-app WebView browser** that opens the shared Gemini Canvas
 tool directly inside the app:
 
-**https://share.gemini.google/A5stAkB9zlTz**
+**https://share.gemini.google/xxJlhlMz8eX7**
 
 It does not open Chrome, Chrome Custom Tabs, the Gemini app, or any external browser.
 
