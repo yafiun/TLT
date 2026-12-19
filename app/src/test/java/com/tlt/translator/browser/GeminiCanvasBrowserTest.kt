@@ -9,7 +9,7 @@ class GeminiCanvasBrowserTest {
     @Test
     fun canvasUrlIsTheSharedGeminiCanvasLink() {
         assertEquals(
-            "https://share.gemini.google/xxJlhlMz8eX7",
+            "https://share.gemini.google/olwvcf2iaxyo",
             GeminiCanvasBrowser.CANVAS_URL,
         )
         assertTrue(GeminiCanvasBrowser.CANVAS_URL.startsWith("https://share.gemini.google/"))

@@ -9,7 +9,7 @@ package com.tlt.translator.browser
  */
 object GeminiCanvasBrowser {
 
-    const val CANVAS_URL = "https://share.gemini.google/xxJlhlMz8eX7"
+    const val CANVAS_URL = "https://share.gemini.google/olwvcf2iaxyo"
 
     /**
      * Makes the WebView's user agent Chrome-compatible for sites that reject
