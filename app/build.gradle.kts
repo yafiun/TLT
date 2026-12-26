@@ -21,8 +21,8 @@ android {
         applicationId = "com.tlt.translator"
         minSdk = 26
         targetSdk = 37
-        versionCode = 4
-        versionName = "2.0.2"
+        versionCode = 5
+        versionName = "2.0.3"
     }
 
     buildTypes {
